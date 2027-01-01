@@ -28,30 +28,30 @@
     "start": "fnm use; NEXT_PUBLIC_APP_VERSION=$npm_package_version next start"
   },
   "dependencies": {
-    "@netlify/plugin-nextjs": "5.16.1",
+    "@netlify/plugin-nextjs": "5.16.14",
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/typography": "^0.5.19",
     "dayjs": "1.11.23",
-    "next": "16.3.8",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.3",
-    "@commitlint/config-conventional": "21.2.3",
-    "@tailwindcss/postcss": "4.3.3",
-    "@trivago/prettier-plugin-sort-imports": "^6.0.2",
-    "@types/node": "24.19.0",
-    "@types/react": "^19.3.0",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@trivago/prettier-plugin-sort-imports": "^6.1.2",
+    "@types/node": "24.19.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "husky": "^9.1.7",
-    "lint-staged": "17.6.0",
-    "oxlint": "1.86.0",
-    "prettier": "3.9.9",
-    "sort-package-json": "^4.0.0",
+    "lint-staged": "17.7.1",
+    "oxlint": "1.100.0",
+    "prettier": "3.10.3",
+    "sort-package-json": "^4.2.1",
     "standard-version": "^9.5.0",
-    "tailwindcss": "4.3.3",
-    "typescript": "7.0.2"
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2"
   },
   "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0",
   "engines": {
